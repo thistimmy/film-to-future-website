@@ -20,51 +20,93 @@
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="script.js"></script>
   </head>
   <body>
     <!-- Nav Bar -->
-    <div class="navbar">
-      <nav>
+    <nav class="navbar">
+      <div class="nav-wide">
         <div class="nav-logo">
           <img src="assets/ftf-logomark.svg" alt="Film to Future" />
         </div>
-        <div class="nav-items">
-          <ul class="nav-list">
-            <li class="nav-link"><a href="">Get Involved</a></li>
-          </ul>
-          <button class="nav-menu">
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+        <ul class="nav-list">
+          <li><a href="">Home</a></li>
+          <li><a href="">About Us</a></li>
+          <li><a href="">Projects</a></li>
+          <li><a href="">Events</a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">Get Involved</a></li>
+        </ul>
+        <div onclick="showSidebar()" class="mobile-only">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#000000"
+          >
+            <path
+              d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"
+            />
+          </svg>
         </div>
-      </nav>
+      </div>
       <hr />
-    </div>
+      <ul class="nav-sidebar">
+        <li onclick="hideSidebar()">
+          <svg
+            class="nav-sidebar-close"
+            xmlns="http://www.w3.org/2000/svg"
+            height="36px"
+            viewBox="0 -960 960 960"
+            width="36px"
+            fill="#fffffa"
+          >
+            <path
+              d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"
+            />
+          </svg>
+        </li>
+        <li><a href="">Home</a></li>
+        <li><a href="">About Us</a></li>
+        <li><a href="">Projects</a></li>
+        <li><a href="">Events</a></li>
+        <li><a href="">Blog</a></li>
+        <li><a href="">Get Involved</a></li>
+      </ul>
+    </nav>
+
     <!-- Hero Section -->
     <section class="hero">
-      <h1 class="hero-header">A Future Without Plastic Waste</h1>
-      <p class="hero-blurb">
-        Film to Future is a student-led organization dedicated to spreading
-        awareness about plastic film pollution and helping individuals
-        contribute to a cleaner planet.
-      </p>
-      <div class="hero-cta">
-        <button class="button-filled">Get Involved</button>
-        <button class="button-outlined">Learn More</button>
+      <div class="hero-info">
+        <h1 class="hero-header">A Future Without Plastic&nbsp;Waste</h1>
+        <p class="hero-blurb">
+          Film to Future is a student-led organization dedicated to spreading
+          awareness about plastic film pollution and helping individuals
+          contribute to a cleaner planet.
+        </p>
+        <div class="hero-cta">
+          <button class="button-filled">Get Involved</button>
+          <button class="button-outlined">Learn More</button>
+        </div>
       </div>
       <div class="hero-cover-image">
-        <img src="assets/hero-image.jpg" />
+        <img
+          src="assets/hero-image.jpg"
+          width="1920"
+          height="1440"
+          alt="film to future group photo"
+        />
       </div>
     </section>
     <!-- Section-1 -->
     <section class="section-1">
-      <h1 class="sec-1-heading">
+      <h2 class="sec-1-heading">
         It’s
-        <span>only one</span><br />
-        plastic bag...
-      </h1>
+        <span>only one</span>
+        plastic&nbsp;bag...
+      </h2>
       <div class="sec-1-stat-cards">
         <div class="sec-1-card">
           <h2 class="sec-1-card-heading">12M+ tons</h2>
@@ -81,7 +123,7 @@
           </p>
         </div>
         <div class="sec-1-card">
-          <h2 class="sec-1-card-heading">1,000+ years</h2>
+          <h2 class="sec-1-card-heading">1,000 years</h2>
           <p class="sec-1-card-blurb">
             to break down one piece of plastic film.
           </p>
@@ -108,6 +150,7 @@
         </div>
       </div>
       <p class="sec-1-cta"><a href="">Learn More --></a></p>
+      <section class="section-2"></section>
     </section>
   </body>
 </html>
